@@ -12,7 +12,8 @@ const project = (title, type, description, stack, githubUrl, demoUrl = "", date 
 const projects = [];
 
 projects.push(
-  project("Soothsay", "AI Editorial Audit", "The first writer-facing LLMEO audit tool. Grades drafts on how well ChatGPT, Perplexity, Claude, and Gemini cite them, alongside SEO, readability, and originality.", ["AI", "Next.js", "LLMEO"], "", "http://soothsay.io/", "2026", "2026-01-01"),
+  project("Shiplogue", "Local-First Developer Tool", "An open-source, local-first stand-up tool that turns your commits, AI agent sessions, and PRs into an evidence-checked draft. Nothing posts until you review it.", ["TypeScript", "VS Code", "MCP", "AI"], "https://github.com/Phenzic/shiplogue", "https://shiplogue.dev/", "2026", "2026-12-01"),
+  project("Soothsay", "AI Editorial Audit", "The first writer-facing LLMEO audit tool. Grades drafts on how well ChatGPT, Perplexity, Claude, and Gemini cite them, alongside SEO, readability, and originality.", ["AI", "Next.js", "LLMEO"], "", "https://soothsay.io/", "2026", "2026-01-01"),
   project("MERN Clothing Store", "Full-Stack Web App", "A full-stack ecommerce build with a Node, Express, React, and MongoDB stack.", ["React", "Node.js", "MongoDB"], "https://github.com/Phenzic/MERN-Website"),
   project("DBank", "Internet Computer Dapp", "A simple banking dapp built on the Internet Computer to explore Motoko and decentralised application logic.", ["Internet Computer", "Motoko", "JavaScript"], "https://github.com/Phenzic/icp-project-dbank-app", "https://kxkuz-gyaaa-aaaal-aaqdq-cai.raw.ic0.app/"),
   project("DKeeper", "Web3 Notes App", "A decentralised note-keeping app built with Internet Computer and Motoko.", ["Internet Computer", "Motoko", "Web3"], "https://github.com/Phenzic/dkeeper"),
